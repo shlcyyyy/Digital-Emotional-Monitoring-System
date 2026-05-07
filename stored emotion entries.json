@@ -1,0 +1,21 @@
+{
+    "students": [
+        {
+            "name": "sharms",
+            "entries": [
+                {
+                    "date": "2026-05-07",
+                    "emotion": "Sad",
+                    "intensity": 3,
+                    "reflection": "hys"
+                },
+                {
+                    "date": "2026-05-07",
+                    "emotion": "Happy",
+                    "intensity": 8,
+                    "reflection": "yeyyyy! finally patapos na finals, sana magbakasyon na huhu."
+                }
+            ]
+        }
+    ]
+}
